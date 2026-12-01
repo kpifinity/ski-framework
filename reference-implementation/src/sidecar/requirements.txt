@@ -1,9 +1,9 @@
 # SKI Sidecar — pinned dependencies.
-fastapi==0.162.0
-uvicorn[standard]==0.54.0
-pydantic==2.14.2
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
 python-dotenv==1.2.4
-httpx==0.28.1
+httpx==0.29.0
 kafka-python==2.3.2
 prometheus-client>=0.20,<1
 # Explicit floors for transitive/base-image build tooling flagged by the
