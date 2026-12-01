@@ -1,10 +1,10 @@
 # audit-ledger — pinned dependencies.
-psycopg[binary]==3.3.6
-sqlalchemy==2.0.55
-click==8.5.0
-pydantic==2.14.2
+psycopg[binary]==3.3.9
+sqlalchemy==2.0.58
+click==8.5.1
+pydantic==2.14.4
 python-dotenv==1.2.4
 jinja2==3.1.6
-pyyaml==6.0.3
-httpx==0.28.1
+pyyaml==6.0.4
+httpx==0.29.0
 tabulate==0.10.0
