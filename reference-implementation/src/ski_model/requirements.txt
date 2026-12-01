@@ -1,14 +1,14 @@
 # SKI Model — pinned dependencies.
 # Update via pip-compile; do not loosen pins without a security review.
-fastapi==0.162.0
-uvicorn[standard]==0.54.0
-pydantic==2.14.2
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
 python-dotenv==1.2.4
-psycopg[binary]==3.3.6
-sqlalchemy[asyncio]==2.1.6
-pyyaml==6.0.3
+psycopg[binary]==3.3.9
+sqlalchemy[asyncio]==2.1.9
+pyyaml==6.0.4
 prometheus-client==0.26.0
-httpx==0.28.1
+httpx==0.29.0
 cryptography==50.0.2
 # No cloud-LLM SDK, ever: the runtime has no cloud backend (v3.2.0 removed the
 # unused anthropic pin). CI enforces this with scripts/check-no-cloud-llm-sdks.py.
